@@ -1,0 +1,130 @@
+# {{{
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+alias .....='cd ../../../..'
+alias :q='exit'
+alias P='pkg list-all'
+alias T='muuestras'
+alias ai='aichat'
+alias apu='pkg up -y'
+alias asd='yes | pkg install'
+alias b='bat --style=auto --no-paging --chop-long-lines'
+alias bbnm='nvim ~/.bashrc'
+alias bin='cd /data/data/com.termux/files/usr/bin && ls '
+alias bnm='nvim ~/.bash_aliases'
+alias chm='chmod 766'
+alias chmo='chmod 700'
+alias chulet='nvim ~/.chuleta'
+alias cs='printf "\033c"'
+alias curld='curl -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.157 Safari/537.36"'
+alias curlh='curl -sILX GET'
+alias curlm='curl -A "Mozilla/5.0 (iPhone; CPU iPhone OS 6_1_3 like Mac OS X) AppleWebKit/536.26 (KHTML, like Gecko) CriOS/28.0.1500.12 Mobile/10B329 Safari/8536.25"'
+alias cp='cp -r'
+alias cvb='nvim ~/.config/nvim/init.vim'
+alias diff='diff --color=auto'
+alias doo='cd ~/storage/downloads && ls'
+alias dvvb='rip -f ~/.local/share/vifm/Trash/'
+alias etc='cd /data/data/com.termux/files/usr/etc && ls'
+alias f='fzf'
+alias lo='eza --icons '
+alias ff='ffmpeg -i'
+alias figl='figlet'
+alias grep='grep --color=auto'
+alias gtt='gtt -dst spanich -src English'
+alias h2='html2text'
+alias hee='bat --paging=never --plain --language=help'
+alias his='history'
+alias ip='ip -color'
+alias kkk='nvim $(fzf  --preview="bat --color=auto {}")'
+alias l1='ls -1F --group-directories-first'
+alias l1m='ls -1F --group-directories-first | more'
+alias la='ls -a'
+alias ls='ls --color=auto'
+alias lsl='ls -lh'
+alias lsr='ls -R --color=auto'
+alias mkdir='mkdir -p -v'
+alias p='termux-clipboard-get >'
+alias paf='pastel format'
+alias pal='pastel list'
+alias pac='pastel color'
+alias pdg='pdfgrep --color=auto'
+alias pe='pet list'
+alias pec='pet clip'
+alias pesh='pet search'
+alias pgs='ping -c 10 google.com'
+alias pkgi='pkg install -y'
+alias pkgr='pkg unistall -y'
+alias pkgs='pkg show'
+alias pkgu='pkg up'
+alias pkl='pkg list-install'
+alias play='asciinema play'
+alias pyt='python3'
+alias r='rm $(fzf)'
+alias rgb='batgrep --paging=never'
+alias rm='rm -fr'
+alias rmm='rip'
+alias s='sudo'
+alias sa='cd ~/storage/shared/ && ls'
+alias sdf='nvim ~/.local/share/lscolors.sh'
+alias shar='cd /data/data/com.termux/files/usr/share && ls'
+alias so='source /data/data/com.termux/files/home/.bashrc'
+alias apistar='termux-api-start'
+alias apistop='termux-api-stop'
+alias t-color='nvim ~/.termux/colors.properties'
+alias tu='sudo su'
+alias tutu='nvim /data/data/com.termux/files/home/.chuleta'
+alias vas='cd /data/data/com.termux/files/usr/var && ls'
+alias vfz='nvim $(fzf)'
+alias vh='nvim $(fzf)'
+alias vui='cd /data/data/com.termux/files/home/.local/share/nvim/plugged'
+alias vv='vim'
+alias vvbn='vifm \.'
+alias vvg='vivid generate'
+alias vz='nvim ~/.z'
+alias wget='wget -c'
+alias wsca='termux-wifi-scaninfo'
+alias yt='yt-dlp'
+alias rott='termux-chroot64'
+#}}}
+alias gru='grun --shell'
+alias mdep='NVIM_APPNAME=nvim-deps nvim --'
+alias ips='sudo ip addr show wlan0'
+alias tchroot='termux-chroot'
+alias prmm='nvim ~/.lib/miprompt.sh'
+alias sheet='tldr'
+alias diff='diff --color=auto'
+alias c='bat --style=plain --no-paging --chop-long-lines'
+alias fd="fd -H"
+alias fdir="find . -type d -name"
+alias ffil="find . -type f -name"
+alias grep="grep --color=auto"
+#alias la="ez"
+#alias ll="ezl"
+#alias lr="ezr"
+#alias lt="ezt"
+alias ldir="ls -d */"
+alias ln="ln -sfnv"
+alias v='nvim'
+alias rw='sponge'
+he() {
+	"$@" --help 2>&1 | hee
+}
+
+ffg() {
+	fzf --height 70% --layout reverse --info inline --border \
+		--preview 'file {}' --preview-window up,1,border-horizontal \
+		--bind 'ctrl-/:change-preview-window(50%|hidden|)' \
+		--color 'fg:bbccdd,fg+:ddeeff,bg:010000,preview-bg:000000,border:778899' \
+		--preview-window 'right:70%' --preview 'bat --color=auto --style=header,grid --line-range :500 {}'
+}
+
+sxt() {
+	mv "$1" "${1%.*}"
+
+}
+
+_paf() {
+
+	cat "$@" | pastel color | pastel format hex
+}

@@ -1,0 +1,7 @@
+require("plug.bufferline")
+require("plug.cmp")
+require("plug.fzf")
+require("plug.line")
+--require("plug.lualine")
+require("plug.noice")
+require("plug.ccc")

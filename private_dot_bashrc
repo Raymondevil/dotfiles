@@ -1,0 +1,59 @@
+shopt -s checkwinsize
+shopt -s expand_aliases
+shopt -s histappend
+shopt -s autocd
+shopt -s cdspell
+# shopt -s direxpand
+shopt -s dirspell
+shopt -s execfail
+# shopt -s no_empty_cmd_completion
+shopt -s progcomp
+#shopt -s promptvars
+shopt -s extglob
+export HISTIGNORE="&:ls:[bf]g:exit"
+export HISTFILESIZE=1500
+
+# Make multiline commands editable
+shopt -s cmdhist
+shopt -s lithist
+
+# Turn on history and history expansion
+#set -o histexpand
+#set -o history
+#_p1="\n┌──(R㉿MSES)─"
+#_p2="[\w]"
+#_p3="\n└─> \$ "
+# Enable Git prompt and completion
+#export
+#export SHELL=~/.termux/shell
+
+export PATH="${HOME}/.bin:${HOME}/.gts:${HOME}/.local/bin:$PATH"
+
+PS1=' \n \[\e[0;38;5;2m\]┌──(R㉿MSES)\[\e[0;38;5;17m\]-[\w] \[\e[0m\]\n \[\e[38;5;10m\]└─\$\[\e[0m\] '
+#       PS1='\n\[\e[38;5;81m\]┌──(R㉿MSES)\[\e[0m\]\[\e[0;38;5;197m\]-[\w]\[\e[0m\]\n\[\e[38;5;226m\]└─\$\[\e[0m\] '
+#{{{
+source "${HOME}/.config/shell/environment.sh"
+source "${HOME}/.config/shell/functions.sh"
+source "${HOME}/.config/shell/aliases.sh"
+source "${HOME}/.config/shell/lscolors.sh"
+alias reload="source ~/.bashrc"
+# Tool confs for bash
+if type fzf >/dev/null; then
+    eval "$(fzf --bash)"
+fi
+
+# Local configurations
+#[ -f "${HOME}/.bash_aliases" ] && source "${HOME}/.bash_aliases"
+if [[ -x /data/data/com.termux/files/usr/libexec/termux/command-not-found ]]; then
+    command_not_found_handle() {
+        /data/data/com.termux/files/usr/libexec/termux/command-not-found "$1"
+    }
+fi
+if [[ -r /data/data/com.termux/files/usr/share/bash-completion/bash_completion ]]; then
+     . /data/data/com.termux/files/usr/share/bash-completion/bash_completion
+fi
+
+#[[ -f ${PREFIX}/share/fzf/key-bindings.bash ]] && source "${PREFIX}/share/fzf/key-bindings.bash"
+
+set -o vi
+#source ~/.inputrc

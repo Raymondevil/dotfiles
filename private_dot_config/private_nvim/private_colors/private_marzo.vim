@@ -1,0 +1,100 @@
+highlight clear
+set background=dark
+let g:colors_name='marzo'
+
+" ===
+" == UI
+" ===
+
+hi Normal guifg=#d0c38c guibg=#000000 guisp=NONE 
+hi Title guifg=#72333f guibg=NONE guisp=NONE 
+hi DiffDelete guifg=#99b083 guibg=#0c0603 guisp=NONE 
+hi Warnings guifg=#a7cb7c guibg=#364b16 guisp=NONE 
+hi ColorColumn guifg=NONE guibg=#100812 guisp=NONE 
+hi ReplaceMode guifg=#c3a56c guibg=#000000 guisp=NONE 
+hi Conceal guifg=#b09c42 guibg=NONE guisp=NONE 
+hi SpecialChar guifg=#655bd3 guibg=NONE guisp=NONE 
+hi LineNr guifg=#2bd428 guibg=NONE guisp=NONE 
+hi SpellRare guifg=#83aa29 guibg=NONE guisp=#d3869b 
+hi PmenuThumb guifg=NONE guibg=#000000 guisp=NONE 
+hi TermCursorNC guifg=#b7529c guibg=#091e22 guisp=NONE 
+hi Changed guifg=#4a8847 guibg=NONE guisp=NONE 
+hi VertSplit guifg=#de7c66 guibg=#000000 guisp=NONE 
+hi Number guifg=#a64c79 guibg=NONE guisp=NONE 
+hi SignColumn guifg=#8f4348 guibg=#000000 guisp=NONE 
+hi Removed guifg=#71c932 guibg=NONE guisp=NONE 
+hi Identifier guifg=#c59585 guibg=NONE guisp=NONE 
+hi Cursor guifg=NONE guibg=NONE guisp=NONE 
+hi Type guifg=#5160b2 guibg=NONE guisp=NONE 
+hi Comment guifg=#802a91 guibg=NONE guisp=NONE 
+hi SpellCap guifg=#dc33a6 guibg=NONE guisp=#83a598 
+hi Folded guifg=#d98885 guibg=#142022 guisp=NONE 
+hi StatusLineNC guifg=#149d68 guibg=#000000 guisp=NONE 
+hi DiffText guifg=#18c947 guibg=#000000 guisp=NONE 
+hi StorageClass guifg=#6ea04d guibg=NONE guisp=NONE 
+
+hi Todo guifg=#2d73c2 guibg=#000000 guisp=NONE 
+hi Error guifg=#7b332c guibg=#000000 guisp=NONE 
+hi WarningMsg guifg=#776539 guibg=NONE guisp=NONE 
+hi PreProc guifg=#476c6f guibg=NONE guisp=NONE 
+hi ToolbarButton guifg=#d97983 guibg=#16270a guisp=NONE 
+hi DiffAdd guifg=#9d5d74 guibg=#000000 guisp=NONE 
+hi WildMenu guifg=#9aaa35 guibg=#1b3b13 guisp=NONE 
+hi MoreMsg guifg=#4f5bdf guibg=NONE guisp=NONE 
+hi PmenuSel guifg=#7cacbb guibg=#09080c guisp=NONE 
+hi Include guifg=#cb8337 guibg=NONE guisp=NONE 
+hi StatusLine guifg=#69e363 guibg=#0f0507 guisp=NONE 
+hi Conditional guifg=#2bc199 guibg=NONE guisp=NONE 
+hi Constant guifg=#272478 guibg=NONE guisp=NONE 
+hi Debug guifg=#8775b1 guibg=NONE guisp=NONE 
+hi CursorLineNr guifg=#533373 guibg=#180b19 guisp=NONE 
+hi InsertMode guifg=#9f1dc3 guibg=#000000 guisp=NONE 
+hi Keyword guifg=#4cd380 guibg=NONE guisp=NONE 
+hi NormalMode guifg=#3fdcd2 guibg=#000000 guisp=NONE 
+hi Added guifg=#8e8630 guibg=NONE guisp=NONE 
+hi Question guifg=#c5859f guibg=NONE guisp=NONE 
+hi FoldColumn guifg=#c99b97 guibg=#051c07 guisp=NONE 
+hi Structure guifg=#776433 guibg=NONE guisp=NONE 
+hi SpellLocal guifg=#384f7d guibg=NONE guisp=#8ec07c 
+hi Typedef guifg=#623f74 guibg=NONE guisp=NONE 
+hi Underlined guifg=#195e88 guibg=NONE guisp=#83a598 
+hi Repeat guifg=#3d1ea3 guibg=NONE guisp=NONE 
+hi String guifg=#d7a134 guibg=NONE guisp=NONE 
+hi Macro guifg=#97884d guibg=NONE guisp=NONE 
+hi Character guifg=#a0de76 guibg=NONE guisp=NONE 
+hi TabLineSel guifg=#5f3a86 guibg=#28171b guisp=NONE 
+hi PmenuSbar guifg=NONE guibg=#332339 guisp=NONE 
+hi Label guifg=#748934 guibg=NONE guisp=NONE 
+hi VisualMode guifg=#23b234 guibg=#0c2a0f guisp=NONE 
+hi PreCondit guifg=#713585 guibg=NONE guisp=NONE 
+hi DiffChange guifg=#4b8c72 guibg=#000000 guisp=NONE 
+hi Delimiter guifg=#931449 guibg=NONE guisp=NONE 
+hi Terminal guifg=#af8530 guibg=#000000 guisp=NONE 
+hi Operator guifg=#e8b573 guibg=NONE guisp=NONE 
+hi Function guifg=#b5d77a guibg=NONE guisp=NONE 
+hi ErrorMsg guifg=#de5dcf guibg=#000000 guisp=NONE 
+hi Float guifg=#4959b1 guibg=NONE guisp=NONE 
+hi Visual guifg=NONE guibg=#000000 guisp=NONE 
+hi CursorIM guifg=NONE guibg=NONE guisp=NONE 
+hi MatchParen guifg=NONE guibg=#080406 guisp=NONE 
+hi Define guifg=#7d79e6 guibg=NONE guisp=NONE 
+hi Pmenu guifg=#5c5f8b guibg=#000000 guisp=NONE 
+hi Search guifg=#747c35 guibg=#09100b guisp=NONE 
+hi SpecialKey guifg=#6a9a9e guibg=NONE guisp=NONE 
+hi CommandMode guifg=#4c7a5d guibg=#2f1b21 guisp=NONE 
+hi TabLineFill guifg=#235391 guibg=#020b0d guisp=NONE 
+hi SpecialComment guifg=#2f5b7f guibg=NONE guisp=NONE 
+hi TabLine guifg=#76317c guibg=#0b2126 guisp=NONE 
+hi Ignore guifg=#cb865e guibg=NONE guisp=NONE 
+hi ToolbarLine guifg=NONE guibg=#000000 guisp=NONE 
+hi Exception guifg=#373a81 guibg=NONE guisp=NONE 
+hi NonText guifg=#9a9318 guibg=NONE guisp=NONE 
+hi CursorLine guifg=NONE guibg=#000000 guisp=NONE 
+hi Boolean guifg=#8cc218 guibg=NONE guisp=NONE 
+hi Directory guifg=#7fc051 guibg=NONE guisp=NONE 
+hi ModeMsg guifg=#de5553 guibg=NONE guisp=NONE 
+hi SpellBad guifg=#772ea5 guibg=NONE guisp=#fb4934 
+hi Statement guifg=#a37b17 guibg=NONE guisp=NONE 
+hi Special guifg=#642f6e guibg=NONE guisp=NONE 
+hi EndOfBuffer guifg=#095e97 guibg=NONE guisp=NONE 
+hi IncSearch guifg=#9adb45 guibg=#000000 guisp=NONE 
